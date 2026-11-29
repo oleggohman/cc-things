@@ -11,6 +11,7 @@ Claude Code plugin marketplace.
 /plugin install whatsapp@oleggohman-cc-things
 /plugin install provider-router@oleggohman-cc-things
 /plugin install outlook@oleggohman-cc-things
+/plugin install meeting-insights@oleggohman-cc-things
 ```
 
 Claude organization marketplaces only accept private repositories, so `main` is mirrored to a private copy by `.github/workflows/mirror.yml`; the organization syncs from that copy.
@@ -60,3 +61,12 @@ List, search and read the mail, contacts and calendar that New Outlook for Mac h
 - On Apple Silicon the launcher downloads a checksum-verified program from the release; otherwise it builds with cargo.
 
 macOS only. Requires New Outlook for Mac; Rust is needed only when there is no prebuilt program for your machine.
+
+### meeting-insights
+
+Read-only access to the AudioCodes Meeting Insights Integration API: recordings, AI insights, transcripts and audit/activity logs.
+
+- MCP server: [oleggohman/meeting-insights-mcp](https://github.com/oleggohman/meeting-insights-mcp) with 13 tools, 5 resources and 4 prompts, plus the `meeting-insights` skill.
+- Set `MeetingInsights_CLIENT_ID`, `MeetingInsights_CLIENT_SECRET`, `MeetingInsights_HOST` and `MeetingInsights_IAM_HOST` in your environment before starting Claude Code.
+
+Requires Node.js.
