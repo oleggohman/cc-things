@@ -67,6 +67,6 @@ macOS only. Requires New Outlook for Mac; Rust is needed only when there is no p
 Read-only access to the AudioCodes Meeting Insights Integration API: recordings, AI insights, transcripts and audit/activity logs.
 
 - MCP server: [oleggohman/meeting-insights-mcp](https://github.com/oleggohman/meeting-insights-mcp) with 13 tools, 5 resources and 4 prompts, plus the `meeting-insights` skill.
-- Claude Code asks for Client ID and Client secret when you enable the plugin (change later via `/plugin`). The host defaults to `emea.meetinginsights.com`.
+- Settings (Client ID, Client secret, hosts) are entered on the plugin settings page: Claude Code asks when you enable the plugin, and you can change them later via `/plugin` → meeting-insights. This also applies in the Claude desktop app, where shell exports are not read. The host defaults to `emea.meetinginsights.com`.
 
 Requires Node.js and Claude Code 2.1.207 or later.
