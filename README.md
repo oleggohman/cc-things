@@ -48,7 +48,7 @@ Requires [uv](https://docs.astral.sh/uv/), Go and a C compiler; `ffmpeg` is opti
 
 ### provider-router
 
-Route model requests by prefix (`anthropic:`, `zai:`, `openai:`, `custom:<name>:`) to other providers while unprefixed models stay on your Claude subscription. Works for the main session and subagents in parallel.
+Route model requests by prefix (`anthropic:`, `zai:`, `openai:`, `xai:`, `openrouter:`, `custom:<name>:`) to other providers while unprefixed models stay on your Claude subscription. Works for the main session and subagents in parallel.
 
 - Source: [oleggohman/cc-provider-router](https://github.com/oleggohman/cc-provider-router), a TypeScript mod with no build step.
 - API keys and custom endpoints are set in the plugin config when you enable it.
