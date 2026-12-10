@@ -98,6 +98,30 @@
         "productivity"
       ],
       "category": "productivity"
+    },
+    {
+      "name": "apple-business",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/oleggohman/apple-business-mcp.git",
+        "ref": "v2.0.0"
+      },
+      "description": "Apple Business Manager / Apple School Manager MCP server: 39 read tools (devices, MDM servers, blueprints, apps, users, audit events, webhooks) plus guarded write tools (device assignment, MDM commands, blueprints, configurations, webhooks) that stay off unless you enable them",
+      "version": "2.0.0",
+      "author": {
+        "name": "oleggohman"
+      },
+      "homepage": "https://github.com/oleggohman/apple-business-mcp",
+      "license": "MIT",
+      "keywords": [
+        "mcp",
+        "apple",
+        "apple-business-manager",
+        "apple-school-manager",
+        "mdm",
+        "device-management"
+      ],
+      "category": "productivity"
     }
   ]
 }

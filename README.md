@@ -12,6 +12,7 @@ Claude Code plugin marketplace.
 /plugin install provider-router@oleggohman-cc-things
 /plugin install outlook@oleggohman-cc-things
 /plugin install meeting-insights@oleggohman-cc-things
+/plugin install apple-business@oleggohman-cc-things
 ```
 
 Claude organization marketplaces only accept private repositories, so `main` is mirrored to a private copy by `.github/workflows/mirror.yml`; the organization syncs from that copy.
@@ -70,3 +71,12 @@ Read-only access to the AudioCodes Meeting Insights Integration API: recordings,
 - Settings (Client ID, Client secret, hosts) are entered on the plugin settings page: Claude Code asks when you enable the plugin, and you can change them later via `/plugin` → meeting-insights. This also applies in the Claude desktop app, where shell exports are not read. The host defaults to `emea.meetinginsights.com`.
 
 Requires Node.js and Claude Code 2.1.207 or later.
+
+### apple-business
+
+Apple Business Manager / Apple School Manager from Claude: 39 read tools (devices, MDM servers, blueprints, apps, users, audit events, webhooks) plus guarded write tools (device assignment, MDM commands, blueprints, configurations, webhooks) that stay off unless you enable them.
+
+- MCP server: [oleggohman/apple-business-mcp](https://github.com/oleggohman/apple-business-mcp), bundled so no build step is needed.
+- Credentials and the write-tools switch are entered on the plugin settings page when you enable the plugin.
+
+Requires Node.js.
