@@ -128,10 +128,10 @@
       "source": {
         "source": "url",
         "url": "https://github.com/CLDZE/okta-mcp.git",
-        "ref": "v0.1.1"
+        "ref": "v0.1.2"
       },
       "description": "Okta Admin Management API MCP server and skill: read-only by default (all GET operations, private_key_jwt + DPoP); set OKTA_MCP_READ_ONLY in the environment to change that",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "author": {
         "name": "oleggohman"
       },
