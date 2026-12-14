@@ -13,7 +13,6 @@ Claude Code plugin marketplace.
 /plugin install outlook@oleggohman-cc-things
 /plugin install meeting-insights@oleggohman-cc-things
 /plugin install apple-business@oleggohman-cc-things
-/plugin install okta-admin-mcp@oleggohman-cc-things
 ```
 
 Claude organization marketplaces only accept private repositories, so `main` is mirrored to a private copy by `.github/workflows/mirror.yml`; the organization syncs from that copy.
@@ -81,13 +80,3 @@ Apple Business Manager / Apple School Manager from Claude: 39 read tools (device
 - Credentials and the write-tools switch are entered on the plugin settings page when you enable the plugin.
 
 Requires Node.js.
-
-### okta-admin-mcp
-
-Okta Admin Management API from Claude: every GET operation, authenticated with private_key_jwt and DPoP, plus the `okta-admin-mcp` skill.
-
-- MCP server: [CLDZE/okta-mcp](https://github.com/CLDZE/okta-mcp) (private repository, so you need access to it).
-- Org URL, Client ID, private key file and key ID are entered on the plugin settings page when you enable the plugin.
-- Read-only unless `OKTA_MCP_READ_ONLY` is set in your environment; unset stays read-only.
-
-Requires [uv](https://docs.astral.sh/uv/).
