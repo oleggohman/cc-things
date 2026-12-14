@@ -122,6 +122,28 @@
         "device-management"
       ],
       "category": "productivity"
+    },
+    {
+      "name": "okta-admin-mcp",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/CLDZE/okta-mcp.git",
+        "ref": "v0.1.1"
+      },
+      "description": "Okta Admin Management API MCP server and skill: read-only by default (all GET operations, private_key_jwt + DPoP); set OKTA_MCP_READ_ONLY in the environment to change that",
+      "version": "0.1.1",
+      "author": {
+        "name": "oleggohman"
+      },
+      "homepage": "https://github.com/CLDZE/okta-mcp",
+      "keywords": [
+        "mcp",
+        "okta",
+        "identity",
+        "admin",
+        "read-only"
+      ],
+      "category": "security"
     }
   ]
 }
